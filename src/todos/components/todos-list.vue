@@ -1,34 +1,18 @@
 <script setup lang="ts">
 import TodosItem from "@/todos/components/todos-item.vue";
-import { ref } from "vue";
 import type { Todo } from "@/todos/model/todo.ts";
 
-// Auch diese Daten sind zunächst statisch - da hart kodiert. Um später dynamische Daten
-// zu verwenden, könnte man hier z.B. eine API aufrufen oder eine Datenbank abfragen.
-const todos = ref([
-  { id: 1, title: "Learn Vue", completed: true },
-  { id: 2, title: "Build something awesome", completed: false },
-]);
+// Die Todos werden von der übergeordneten Komponente übergeben.
+// Änderungen werden über Events nach oben kommuniziert.
+defineProps<{
+  todos: Todo[];
+}>();
 
-function deleteTodo(id: number) {
-  // Mutation möglich
-  todos.value.splice(
-    todos.value.findIndex((t) => t.id === id),
-    1,
-  );
-  // Oder immutable re-assignment
-  todos.value = todos.value.filter((t) => t.id !== id);
-}
-
-function toggleTodo(todo: Todo) {
-  // Mutation möglich
-  todo.completed = !todo.completed;
-}
-
-function updateTitle(todo: Todo, title: string) {
-  // Ganz einfache Mutation (alles ist reactive!)
-  todo.title = title;
-}
+const emit = defineEmits<{
+  (e: "delete", id: number): void;
+  (e: "toggle", todo: Todo): void;
+  (e: "update:title", todo: Todo, title: string): void;
+}>();
 </script>
 
 <template>
@@ -37,9 +21,9 @@ function updateTitle(todo: Todo, title: string) {
       v-for="t in todos"
       :key="t.id"
       :todo="t"
-      @update:state="toggleTodo(t)"
-      @update:title="updateTitle(t, $event)"
-      @delete="deleteTodo(t.id)"
+      @update:state="emit('toggle', t)"
+      @update:title="emit('update:title', t, $event)"
+      @delete="emit('delete', t.id)"
     />
   </ul>
 </template>

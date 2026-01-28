@@ -1,5 +1,11 @@
 <script setup lang="ts">
 import TodosFilter from "@/todos/components/todos-filter.vue";
+import type { Todo } from "@/todos/model/todo.ts";
+
+// Die Todos werden für spätere Features benötigt (z.B. Anzahl, "Clear completed").
+defineProps<{
+  todos: Todo[];
+}>();
 </script>
 
 <template>
