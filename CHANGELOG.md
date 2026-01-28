@@ -1,6 +1,14 @@
 # Changelog
 
 
+## v0.0.2
+
+[compare changes](https://github.com/lean-dev/edu-todomvc/compare/v0.0.1...v0.0.2)
+
+### 💅 Refactors
+
+- Divide UI up into components. ([be708ca](https://github.com/lean-dev/edu-todomvc/commit/be708ca))
+
 ## v0.0.1
 
 
