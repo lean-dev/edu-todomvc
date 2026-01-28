@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.0.4
+
+[compare changes](https://github.com/lean-dev/edu-todomvc/compare/v0.0.3...v0.0.4)
+
+### 🚀 Enhancements
+
+- Declare model type to support TypeScript typings. ([dccdd78](https://github.com/lean-dev/edu-todomvc/commit/dccdd78))
+- Introduce props to provide data to components. ([b2f4021](https://github.com/lean-dev/edu-todomvc/commit/b2f4021))
+- Implement todos-item.vue in a reactive way using reactive props. ([2e77e03](https://github.com/lean-dev/edu-todomvc/commit/2e77e03))
+
 ## v0.0.3
 
 [compare changes](https://github.com/lean-dev/edu-todomvc/compare/v0.0.2...v0.0.3)
