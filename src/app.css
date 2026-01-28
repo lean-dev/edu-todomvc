@@ -1,1 +1,6 @@
 @import "todomvc-app-css";
+
+body {
+  font-family: system-ui;
+  font-weight: normal;
+}
