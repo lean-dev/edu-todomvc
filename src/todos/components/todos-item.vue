@@ -1,11 +1,14 @@
 <script setup lang="ts">
 import { ref } from "vue";
+import type { Todo } from "@/todos/model/todo.ts";
 
-// Static data (aktuell statisch)
+// Parent data
 
 // Dies ist eine "presentational" (oder „dump") Komponente: Sie empfängt Todo-Daten
 // als Eingabe und stellt sie dar, besitzt oder verändert die Daten aber nicht direkt.
-const todo = { title: "Static Data", completed: false };
+const { todo } = defineProps<{
+  todo: Todo;
+}>();
 
 // Component state
 
