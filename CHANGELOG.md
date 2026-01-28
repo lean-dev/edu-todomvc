@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.0.5
+
+[compare changes](https://github.com/lean-dev/edu-todomvc/compare/v0.0.4...v0.0.5)
+
+### 🚀 Enhancements
+
+- Install and configure vitest ([35023b6](https://github.com/lean-dev/edu-todomvc/commit/35023b6))
+- Add unit tests for TodosItem ([cd7b659](https://github.com/lean-dev/edu-todomvc/commit/cd7b659))
+
 ## v0.0.4
 
 [compare changes](https://github.com/lean-dev/edu-todomvc/compare/v0.0.3...v0.0.4)
