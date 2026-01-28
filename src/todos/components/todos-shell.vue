@@ -8,11 +8,11 @@ import TodosToolbar from "@/todos/components/todos-toolbar.vue";
   <section class="todoapp">
     <header class="header">
       <h1>todos</h1>
-      <TodosInput/>
+      <TodosInput />
     </header>
     <!-- This section should be hidden by default and shown when there are todos -->
-    <TodosMain/>
+    <TodosMain />
     <!-- This footer should be hidden by default and shown when there are todos -->
-    <TodosToolbar/>
+    <TodosToolbar />
   </section>
 </template>

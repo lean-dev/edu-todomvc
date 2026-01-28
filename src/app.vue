@@ -3,7 +3,7 @@ import TodosShell from "@/todos/components/todos-shell.vue";
 </script>
 
 <template>
-  <TodosShell/>
+  <TodosShell />
   <footer class="info">
     <p>Double-click to edit a todo</p>
     <!-- Remove the below line ↓ -->

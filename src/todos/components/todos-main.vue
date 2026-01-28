@@ -4,8 +4,8 @@ import TodosList from "@/todos/components/todos-list.vue";
 
 <template>
   <section class="main">
-    <input id="toggle-all" class="toggle-all" type="checkbox"/>
+    <input id="toggle-all" class="toggle-all" type="checkbox" />
     <label for="toggle-all">Mark all as complete</label>
-    <TodosList/>
+    <TodosList />
   </section>
 </template>

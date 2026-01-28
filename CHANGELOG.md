@@ -1,6 +1,5 @@
 # Changelog
 
-
 ## v0.0.2
 
 [compare changes](https://github.com/lean-dev/edu-todomvc/compare/v0.0.1...v0.0.2)
@@ -10,7 +9,6 @@
 - Divide UI up into components. ([be708ca](https://github.com/lean-dev/edu-todomvc/commit/be708ca))
 
 ## v0.0.1
-
 
 ### 🚀 Enhancements
 
@@ -27,4 +25,3 @@
 - Simplify npm scripts for now. ([11a9c6b](https://github.com/lean-dev/edu-todomvc/commit/11a9c6b))
 - Added oxlint and oxfmt. Install oxc extension to gain ide/editor support. ([a053ef0](https://github.com/lean-dev/edu-todomvc/commit/a053ef0))
 - Ignore local env vars ([b749385](https://github.com/lean-dev/edu-todomvc/commit/b749385))
-
