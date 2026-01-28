@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.0.3
+
+[compare changes](https://github.com/lean-dev/edu-todomvc/compare/v0.0.2...v0.0.3)
+
+### 🚀 Enhancements
+
+- Implement dump todos-item with editing state. ([4049a5d](https://github.com/lean-dev/edu-todomvc/commit/4049a5d))
+
 ## v0.0.2
 
 [compare changes](https://github.com/lean-dev/edu-todomvc/compare/v0.0.1...v0.0.2)
