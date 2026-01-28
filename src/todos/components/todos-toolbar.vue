@@ -1,17 +1,28 @@
 <script setup lang="ts">
+import { computed } from "vue";
 import TodosFilter from "@/todos/components/todos-filter.vue";
 import type { Todo } from "@/todos/model/todo.ts";
 
-// Die Todos werden für spätere Features benötigt (z.B. Anzahl, "Clear completed").
-defineProps<{
+const props = defineProps<{
   todos: Todo[];
 }>();
+
+// Anzahl der noch nicht erledigten Todos
+const remainingCount = computed(() =>
+  props.todos.filter((t) => !t.completed).length
+);
+
+// Text für die Anzeige mit korrekter Singular/Plural-Form
+const remainingLabel = computed(() => {
+  if (remainingCount.value === 0) return "No items left";
+  if (remainingCount.value === 1) return "One item left";
+  return `${remainingCount.value} items left`;
+});
 </script>
 
 <template>
   <footer class="footer">
-    <!-- This should be `0 items left` by default -->
-    <span class="todo-count"><strong>0</strong> item left</span>
+    <span class="todo-count">{{ remainingLabel }}</span>
     <!-- Remove this if you don't implement routing -->
     <TodosFilter />
     <!-- Hidden if no completed items are left ↓ -->
