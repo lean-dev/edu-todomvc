@@ -1,11 +1,13 @@
 <script setup lang="ts">
 import TodosFilter from "@/todos/components/todos-filter.vue";
+import { useTodosStore } from "@/todos/store/todos.store";
+
+const { remainingLabel } = useTodosStore();
 </script>
 
 <template>
   <footer class="footer">
-    <!-- This should be `0 items left` by default -->
-    <span class="todo-count"><strong>0</strong> item left</span>
+    <span class="todo-count">{{ remainingLabel }}</span>
     <!-- Remove this if you don't implement routing -->
     <TodosFilter />
     <!-- Hidden if no completed items are left ↓ -->
