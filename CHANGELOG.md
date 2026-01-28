@@ -1,0 +1,22 @@
+# Changelog
+
+
+## v0.0.1
+
+
+### 🚀 Enhancements
+
+- Use static template of https://todomvc.com/ ([55d950b](https://github.com/lean-dev/edu-todomvc/commit/55d950b))
+
+### 🩹 Fixes
+
+- Adjust very ugly font defaults. ([629a81e](https://github.com/lean-dev/edu-todomvc/commit/629a81e))
+
+### 🏡 Chore
+
+- Create bare vue app. Initial commit. ([0ff92f3](https://github.com/lean-dev/edu-todomvc/commit/0ff92f3))
+- Simplify gitignore-file. Ignore all editor settings. ([0bc9786](https://github.com/lean-dev/edu-todomvc/commit/0bc9786))
+- Simplify npm scripts for now. ([11a9c6b](https://github.com/lean-dev/edu-todomvc/commit/11a9c6b))
+- Added oxlint and oxfmt. Install oxc extension to gain ide/editor support. ([a053ef0](https://github.com/lean-dev/edu-todomvc/commit/a053ef0))
+- Ignore local env vars ([b749385](https://github.com/lean-dev/edu-todomvc/commit/b749385))
+
