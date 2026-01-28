@@ -7,7 +7,10 @@
     "dev": "vite",
     "preview": "vite preview",
     "build": "vite build",
-    "typecheck": "vue-tsc --build"
+    "typecheck": "vue-tsc --build",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "format": "oxfmt"
   },
   "dependencies": {
     "vue": "^3.5.26"
@@ -17,6 +20,8 @@
     "@types/node": "^24.10.9",
     "@vitejs/plugin-vue": "^6.0.3",
     "@vue/tsconfig": "^0.8.1",
+    "oxfmt": "^0.27.0",
+    "oxlint": "^1.42.0",
     "typescript": "~5.9.3",
     "vite": "^7.3.1",
     "vite-plugin-vue-devtools": "^8.0.5",
