@@ -10,7 +10,9 @@
     "typecheck": "vue-tsc --build",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
-    "format": "oxfmt"
+    "format": "oxfmt",
+    "test": "vitest",
+    "test:run": "vitest run"
   },
   "dependencies": {
     "todomvc-app-css": "^2.4.3",
@@ -20,12 +22,15 @@
     "@tsconfig/node24": "^24.0.4",
     "@types/node": "^24.10.9",
     "@vitejs/plugin-vue": "^6.0.3",
+    "@vue/test-utils": "^2.4.6",
     "@vue/tsconfig": "^0.8.1",
+    "happy-dom": "^20.4.0",
     "oxfmt": "^0.27.0",
     "oxlint": "^1.42.0",
     "typescript": "~5.9.3",
     "vite": "^7.3.1",
     "vite-plugin-vue-devtools": "^8.0.5",
+    "vitest": "^4.0.18",
     "vue-tsc": "^3.2.2"
   },
   "engines": {
