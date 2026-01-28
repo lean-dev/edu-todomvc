@@ -1,4 +1,7 @@
 import { createApp } from "vue";
-import App from "./App.vue";
+
+// Import main app component and styles
+import App from "./app.vue";
+import "./app.css";
 
 createApp(App).mount("#app");
